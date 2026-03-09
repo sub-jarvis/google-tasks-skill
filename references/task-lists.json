@@ -1,0 +1,26 @@
+{
+  "account": "chatt.s.alt@gmail.com",
+  "lists": {
+    "Jarvis Ops": {
+      "id": "TVZUWXdOYUIyVkhaX0x3bQ",
+      "purpose": "Operational tasks for Jarvis (cron monitoring, backups, maintenance)"
+    },
+    "Subhadip Priorities": {
+      "id": "OFRiTjIzc3hWRWUwekYyVg",
+      "purpose": "User's priority action items (job search, appointments, personal tasks)"
+    },
+    "Follow-ups": {
+      "id": "QlNfN3ZIY25wOXhMMEtjQg",
+      "purpose": "Follow-up reminders and check-ins"
+    }
+  },
+  "conventions": {
+    "priority_prefixes": {
+      "P1": "High priority - urgent or important",
+      "P2": "Medium priority - should do soon",
+      "P3": "Low priority - can wait"
+    },
+    "due_date_format": "YYYY-MM-DD",
+    "timezone": "America/New_York"
+  }
+}
